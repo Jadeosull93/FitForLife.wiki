@@ -3,9 +3,8 @@
 
 ## Setting up django-allauth
 * pip install django-allauth
-* We now modify the settings.py file<br/>
-
-# allauth requires these for backend authentication,we are just following the allauth documentation here<br/>
+* We now modify the settings.py file
+* allauth requires these for backend authentication,we are just following the allauth documentation here<br/>
 `AUTHENTICATION_BACKENDS = [`<br/> 
     `# Needed to login by username in Django admin, regardless of `allauth``<br/>
     `'django.contrib.auth.backends.ModelBackend',`<br/>
