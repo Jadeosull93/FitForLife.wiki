@@ -18,5 +18,11 @@
     `'allauth.socialaccount',`<br/>
 * We then add a Site ID:<br/>
 `SITE_ID = 1`<br/>
+* we add a path to the urls files **forallauth.urls** <br/>
+`urlpatterns = [`<br/>
+    `path('products/', include('products.urls')),`<br/>
+    `path('admin/', admin.site.urls),`<br/>
+    `path('accounts/', include('allauth.urls')),`<br/>
+`]`<br/>
 
 
