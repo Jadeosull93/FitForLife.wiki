@@ -1,0 +1,23 @@
+# Welcome to the FitForLife Project Wiki!
+
+
+## Setting up django-allauth
+* pip install django-allauth
+* We now modify the settings.py file<br>/
+
+# allauth requires these for backend authentication,we are just following the allauth documentation here
+`AUTHENTICATION_BACKENDS = [`<br>/   
+    `# Needed to login by username in Django admin, regardless of `allauth``<br>/
+    `'django.contrib.auth.backends.ModelBackend',`<br>/
+    `# `allauth` specific authentication methods, such as login by e-mail`<br>/
+    `'allauth.account.auth_backends.AuthenticationBackend',`<br>/
+    `]`<br>/
+* We now add a few apps that allauth can use into the apps section of settings.py<br>/
+`    'django.contrib.sites',`<br>/
+    `'allauth',`<br>/
+    `'allauth.account',`<br>/
+    `'allauth.socialaccount',`<br>/
+* We then add a Site ID:<br>/
+`SITE_ID = 1`<br>/
+
+
