@@ -10,7 +10,7 @@
     `'django.contrib.auth.backends.ModelBackend',`<br/>
     `# `allauth` specific authentication methods, such as login by e-mail`<br/>
     `'allauth.account.auth_backends.AuthenticationBackend',`<br/>
-    `]`<br>/
+    `]`<br/>
 * We now add a few apps that allauth can use into the apps section of settings.py<br/>
 `    'django.contrib.sites',`<br/>
     `'allauth',`<br/>
