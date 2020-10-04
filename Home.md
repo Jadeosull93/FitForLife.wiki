@@ -18,7 +18,7 @@
     `'allauth.socialaccount',`<br/>
 * We then add a Site ID:<br/>
 `SITE_ID = 1`<br/>
-* we add a path to the urls files **forallauth.urls** <br/>
+* we add a path to the urls files urls.py for **allauth.urls** as this contains the headers for allauth functionality <br/>
 `urlpatterns = [`<br/>
     `path('products/', include('products.urls')),`<br/>
     `path('admin/', admin.site.urls),`<br/>
