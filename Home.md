@@ -1,5 +1,6 @@
 # Welcome to the FitForLife Project Wiki!
 
+[[ Django knowledgebase ]]
 
 ## Setting up django-allauth
 * pip install django-allauth
