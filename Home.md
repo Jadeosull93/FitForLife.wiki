@@ -2,6 +2,8 @@
 
 [my django knowledgebase](https://github.com/Jadeosull93/PythonDjangoResearch/wiki)
 
+## Installing pillow
+* pip install pillow
 
 ## Setting up django-allauth
 * pip install django-allauth
