@@ -5,6 +5,9 @@
 ## Installing pillow
 * pip install pillow
 
+## Crispy Forms
+* pip3 install django-crispy-forms
+
 ## Setting up django-allauth
 * pip install django-allauth
 * We now modify the settings.py file
