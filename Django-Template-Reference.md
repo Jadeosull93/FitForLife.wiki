@@ -1,4 +1,5 @@
 # Django Template Reference
+Splitting a string
 
 `                                {% with plan.details as list %}`<br/>
                                     `{% for i in list.split %}`<br/>
