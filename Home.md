@@ -35,3 +35,6 @@
 # Creating the Plans App
 * python manage.py startapp plans # this is an application which will display available Fit For Life Plans.
 * This creates a new plans directory
+
+
+[[Django Template Reference]]
