@@ -47,7 +47,7 @@
 ## Adding our context processor to the settings file<br/>
 `'context_processors': [`<br/>
 `'django.template.context_processors.debug',`<br/>
-`'django.template.context_processors.request', # `allauth` needs this from django`<br/>
+`'django.template.context_processors.request',`<br/>
 `'django.contrib.auth.context_processors.auth',`<br/>
 `'django.contrib.messages.context_processors.messages',`<br/>
 `'django.template.context_processors.media',`<br/>
