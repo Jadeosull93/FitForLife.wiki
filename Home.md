@@ -36,5 +36,12 @@
 * python manage.py startapp plans # this is an application which will display available Fit For Life Plans.
 * This creates a new plans directory
 
+# Context Processors
+* The context processor is responsible for making the contents of the cart available to all application apps
+* A context processor has a simple interface:
+* it’s a Python function that takes one argument,
+* An HttpRequest object, and returns a dictionary that gets added to the template context.
+* Each context processor must return a dictionary.
+* In the FFL project I use a context processor to make the contents of the cart available to all apps in the application.
 
 [[Django Template Reference]]
