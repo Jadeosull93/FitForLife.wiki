@@ -44,4 +44,14 @@
 * Each context processor must return a dictionary.
 * In the FFL project I use a context processor to make the contents of the cart available to all apps in the application.
 
+## Adding our context processor to the settings file<br/>
+`'context_processors': [`<br/>
+`'django.template.context_processors.debug',`<br/>
+`'django.template.context_processors.request', # `allauth` needs this from django`<br/>
+`'django.contrib.auth.context_processors.auth',`<br/>
+`'django.contrib.messages.context_processors.messages',`<br/>
+`'django.template.context_processors.media',`<br/>
+`'cart.contexts.cart_contents',`<br/>
+`]`<br/><br/>
+
 [[Django Template Reference]]
