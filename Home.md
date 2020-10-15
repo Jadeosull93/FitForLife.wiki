@@ -55,3 +55,8 @@
 `]`<br/><br/>
 
 [[Django Template Reference]]
+
+
+# Blogging Apps
+* [Simple Blog App](https://github.com/jhgaylor/django-blogger)
+
