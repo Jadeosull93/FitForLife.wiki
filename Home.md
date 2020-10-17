@@ -36,6 +36,11 @@
 * python manage.py startapp plans # this is an application which will display available Fit For Life Plans.
 * This creates a new plans directory
 
+# Creating the Workout App
+* python manage.py startapp workouts # this is an application that holds the workout routines used by the various plans.
+* This creates a new plans directory
+
+
 # Context Processors
 * The context processor is responsible for making the contents of the cart available to all application apps
 * A context processor has a simple interface:
