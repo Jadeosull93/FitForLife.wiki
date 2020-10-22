@@ -61,6 +61,8 @@
 
 [[Django Template Reference]]
 
+[[Project Test Strategy]]
+
 
 # Blogging Apps
 * [Simple Blog App](https://github.com/jhgaylor/django-blogger)
