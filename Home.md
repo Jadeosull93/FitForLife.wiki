@@ -10,6 +10,6 @@
 [[Project Test Strategy]]
 
 
-# Blogging Apps
+# References to other Apps
 * [Simple Blog App](https://github.com/jhgaylor/django-blogger)
 
