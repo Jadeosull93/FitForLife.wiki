@@ -38,3 +38,4 @@ An image associated with the workout <br/>
 * Workout instructions
 * The associated points for one iteration.
 * An empty box that accepts a value between 0 and 1000. It defaults to 0 and only accepts numbers.
+* The card should change colour, enlarge or hover when the user enters it.
