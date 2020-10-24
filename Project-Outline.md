@@ -8,3 +8,5 @@ A user who has purchased a subscription can access their plan which consist of a
 
 There is a community league and each user on a plan can compete against other users in the community league table.
 
+Non-members can purchase products and plans, but unless they purchase a plan they cannot access the plan score cards, access the community league or avail of the members discount.
+
