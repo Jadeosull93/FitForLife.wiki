@@ -1,5 +1,7 @@
 # Fit For Life Project Outline
 
+[[To Do List]]
+
 Fir For Life is a company that offer products for those interested in fitness, muscle build and healthy lifestyles. They have a number of premium branded products which can only be purchased through their website.
 
 In addition to the products they also offer a number of plans  available only to members. There are three plans available Cardiovascular, Muscle building and Weight Loss. A member can sign up for an annual subscription to one of these three plans and that subscription also provides access to a discount on FFL's branded products of 20%. The cost of a yearly subscription is 100 Euros. 
