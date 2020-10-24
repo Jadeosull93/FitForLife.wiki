@@ -10,3 +10,4 @@ There is a community league and each user on a plan can compete against other us
 
 Non-members can purchase products and plans, but unless they purchase a plan they cannot access the plan score cards, access the community league or avail of the members discount.
 
+![Plan Page](https://github.com/johnosbb/FullStackDeveloper/blob/master/FFLMochupPlansPage.jpg)
