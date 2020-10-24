@@ -25,3 +25,4 @@ This page has a more detailed description of the product. The user can select th
 
 # Score Card
 This popup or modal shows the users score card for a particular week. They can enter the number of repetitions completed and the card will calculate a total score.<br/> 
+![Score Card](https://github.com/johnosbb/FullStackDeveloper/blob/master/FFLMockupScoreCard.jpg)
