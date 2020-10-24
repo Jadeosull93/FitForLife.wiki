@@ -4,9 +4,11 @@
 1. Find previously submitted projects and check level of functionality
 
 ## HTML Design
-1. Design the HTML for the Score Card. Use the mockup and initial design should just use a place holder for the workout task. Each workout should be a card with an small image/icon for that exercise, a description, brief instructions, a column indicating the points associated with that exercise and a empty box to enter the number of repetitions completed. The box should default to zero. 
+1. Design the HTML for the Score Card. Use the mockup and initial design should just use a place holder for the workout details that will come from the database. Each workout should be a card with an small image/icon for that exercise, a description, brief instructions, a column indicating the points associated with that exercise and a empty box to enter the number of repetitions completed. The box should default to zero. 
 The base of the page should show a total and a summary of league position.
 2. We need a design for the user profile page. This can be based on the one in boutique but must also include details of their plan subscription, when it expires, when purchased. Links to the score cards over the previous months (maybe this needs a separate page). Their league position. A history of recent purchases. Look at other profile pages and see what else might be useful.
+3. Design the HTML for the weekly and Year to date League tables. One page will probably do both, but may be styled slightly differently.
+
 
 ## Product and Plan Details
 1. Complete the description for the three plans. A plan name, a summary description (5-6 lines), a detailed description using comma separated bullet points. It does not include the workouts, that only appears on the score card.
