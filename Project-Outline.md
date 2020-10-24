@@ -28,5 +28,13 @@ This page has a more detailed description of the product. The user can select th
 # Score Card
 This popup or modal shows the users score card for a particular week. They can enter the number of repetitions completed and the card will calculate a total score.<br/> 
 Each card associated with a workout has the following detail: <br/>
-An image associated with the workout <br/> ![Ham Stretch](https://github.com/Jadeosull93/FitForLife/blob/master/media/HamstringStretch.jpg)
+
 ![Score Card](https://github.com/johnosbb/FullStackDeveloper/blob/master/FFLMockupScoreCard.jpg)
+
+An image associated with the workout <br/>
+![Ham Stretch](https://github.com/Jadeosull93/FitForLife/blob/master/media/HamstringStretch.jpg)<br/>
+* Work out name
+* Workout description
+* Workout instructions
+* The associated points for one iteration.
+* An empty box that accepts a value between 0 and 1000. It defaults to 0 and only accepts numbers.
