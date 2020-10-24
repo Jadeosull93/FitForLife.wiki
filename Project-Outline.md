@@ -15,7 +15,7 @@ The Plans Pages shows a list of the three available plans.<br/>
 ![Plan Page](https://github.com/johnosbb/FullStackDeveloper/blob/master/FFLMochupPlansPage.jpg)
 
 ## All Products Page
-The All Products Page allows a user to browse through all available producers and select one or more to purchase. The price shown will be the full price excluding membership discount. Both members and non-members can purchase products.<br/>
+The All Products Page allows a user to browse through all available producers and select one or more to purchase. The price shown will be the full price excluding membership discount. Both members and non-members can purchase products. Selecting the 'Add to Cart' button will bring us to the Individual Products Page.<br/>
 ![All Products Page](https://github.com/johnosbb/FullStackDeveloper/blob/master/FFLMocupAllProductsPage.jpg)
 
 ## Individual Products Page
