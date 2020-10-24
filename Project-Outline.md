@@ -39,3 +39,12 @@ An image associated with the workout <br/>
 * The associated points for one iteration.
 * An empty box that accepts a value between 0 and 1000. It defaults to 0 and only accepts numbers.
 * The card should change colour, enlarge or hover when the user enters it.
+
+
+# Weekly League Table
+* The weekly league table page lists the top points scores for a particular plan.
+![Weekly League Table](https://github.com/johnosbb/FullStackDeveloper/blob/master/FFLMockupLeagueTablePage.jpg)
+
+# Year To Date League Table
+* The year to date league table page lists the top points scores for a particular plan for the year to date.
+![Year To Date League Table](https://github.com/johnosbb/FullStackDeveloper/blob/master/FFlMockupYearToDataLeague.jpg)
