@@ -48,3 +48,10 @@ An image associated with the workout <br/>
 # Year To Date League Table
 * The year to date league table page lists the top points scores for a particular plan for the year to date.
 ![Year To Date League Table](https://github.com/johnosbb/FullStackDeveloper/blob/master/FFlMockupYearToDataLeague.jpg)
+
+
+# Cart Page
+* A page showing the shopping Card Contents
+
+# Profile Page
+* A page showing the User Profile
