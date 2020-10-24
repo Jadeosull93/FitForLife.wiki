@@ -11,14 +11,14 @@ There is a community league and each user on a plan can compete against other us
 Non-members can purchase products and plans, but unless they purchase a plan they cannot access the plan score cards, access the community league or avail of the members discount.
 # Mockups
 ## Plans Page
-The Plans Pages shows a list of the three available plans.
-
+The Plans Pages shows a list of the three available plans.<br/>
 ![Plan Page](https://github.com/johnosbb/FullStackDeveloper/blob/master/FFLMochupPlansPage.jpg)
 
 ## All Products Page
-The All Products Page allows a user to browse through all available producers and select one or more to purchase. The price shown will be the full price excluding membership discount. Both members and non-members can purchase products.
+The All Products Page allows a user to browse through all available producers and select one or more to purchase. The price shown will be the full price excluding membership discount. Both members and non-members can purchase products.<br/>
 ![All Products Page](https://github.com/johnosbb/FullStackDeveloper/blob/master/FFLMocupAllProductsPage.jpg)
 
 ## Individual Products Page
-This page has a more detailed description of the product. The user can select the quantity and if a member can see the discount of 20%. 
+This page has a more detailed description of the product. The user can select the quantity and if a member can see the discount of 20%.<br/> 
+
 ![Individual Product Page](https://github.com/johnosbb/FullStackDeveloper/blob/master/FFLMockupProductPage.jpg)
