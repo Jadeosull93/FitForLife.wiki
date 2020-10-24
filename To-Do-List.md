@@ -8,10 +8,10 @@ The base of the page should show a total and a summary of league position.
 ## Product and Plan Details
 1. Complete the description for the three plans. A plan name, a summary description (5-6 lines), a detailed description using comma separated bullet points. It does not include the workouts, that only appears on the score card.
 2. Complete the text for each of the workouts in the database. Use the admin page to do this.  Each workout has a name, description, instructions and a small icon image.
-3. We currently have 8 products, 4 bars and 4 drinks. Complete the descriptions for these and find the followings:
-a. Four more names for bars.
-b. For powder based products that we could sell, add these as products using admin. Don't worry about the images for now, just complete names, part numbers and descriptions. Follow the FFL naming convention.
-c. Find 8 fitness, muscle building accessories we could sell. Add these as products using admin interface. We do not sell large items so these should be items like wrist bands, small weights, stretch ropes or bands, a floor mat. We need to find images for these that do not have brand information on them or images whose brand information is easily covered. Send the pictures to me, ideally 1920 X 1080 resolution, but not essential.
+3. We currently have 8 products, 4 bars and 4 drinks. Complete the descriptions for these and find the followings:<br/>
+a. Four more names for bars.<br/>
+b. For powder based products that we could sell, add these as products using admin. Don't worry about the images for now, just complete names, part numbers and descriptions. Follow the FFL naming convention.<br/>
+c. Find 8 fitness, muscle building accessories we could sell. Add these as products using admin interface. We do not sell large items so these should be items like wrist bands, small weights, stretch ropes or bands, a floor mat. We need to find images for these that do not have brand information on them or images whose brand information is easily covered. Send the pictures to me, ideally 1920 X 1080 resolution, but not essential.<br/>
 4. Complete a design for the plan subscription that we can put in the product store. This should be like a membership card with the FFL branding (I have png files for our logo, use the bebas font if possible. We need one for each plan, use the image associated with the plan.
 
 
