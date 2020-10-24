@@ -1,5 +1,8 @@
 # To Do List
 
+## Research
+1. Find previously submitted projects and check level of functionality
+
 ## HTML Design
 1. Design the HTML for the Score Card. Use the mockup and initial design should just use a place holder for the workout task. Each workout should be a card with an small image/icon for that exercise, a description, brief instructions, a column indicating the points associated with that exercise and a empty box to enter the number of repetitions completed. The box should default to zero. 
 The base of the page should show a total and a summary of league position.
@@ -14,4 +17,8 @@ b. For powder based products that we could sell, add these as products using adm
 c. Find 8 fitness, muscle building accessories we could sell. Add these as products using admin interface. We do not sell large items so these should be items like wrist bands, small weights, stretch ropes or bands, a floor mat. We need to find images for these that do not have brand information on them or images whose brand information is easily covered. Send the pictures to me, ideally 1920 X 1080 resolution, but not essential.<br/>
 4. Complete a design for the plan subscription that we can put in the product store. This should be like a membership card with the FFL branding (I have png files for our logo, use the bebas font if possible. We need one for each plan, use the image associated with the plan.
 
-
+## Django
+### Add Stripe Capability
+### Allow Cart details for members to be stored
+### Create Tests for all Apps
+1. Create a full test suite for the Product App and then use this as a template for all of the other Apps
