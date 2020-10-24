@@ -1,7 +1,7 @@
 # Welcome to the FitForLife Project Wiki!
 
-[my django knowledgebase](https://github.com/Jadeosull93/PythonDjangoResearch/wiki)
 
+[[ Project Outline ]]
 
 [[Django Features used in this Project]]
 
@@ -9,6 +9,7 @@
 
 [[Project Test Strategy]]
 
+[my django knowledgebase](https://github.com/Jadeosull93/PythonDjangoResearch/wiki)
 
 # References to other Apps
 * [Simple Blog App](https://github.com/jhgaylor/django-blogger)
