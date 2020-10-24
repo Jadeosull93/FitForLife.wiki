@@ -22,3 +22,6 @@ The All Products Page allows a user to browse through all available producers an
 This page has a more detailed description of the product. The user can select the quantity and if a member can see the discount of 20%.<br/> 
 
 ![Individual Product Page](https://github.com/johnosbb/FullStackDeveloper/blob/master/FFLMockupProductPage.jpg)
+
+# Score Card
+This popup or modal shows the users score card for a particular week. They can enter the number of repetitions completed and the card will calculate a total score.<br/> 
