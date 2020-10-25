@@ -58,3 +58,9 @@
 `'django.template.context_processors.media',`<br/>
 `'cart.contexts.cart_contents',`<br/>
 `]`<br/><br/>
+
+
+# Setting up the Admin Environment
+## Super User
+* python manage.py createsuperuser
+* admin/django_149
