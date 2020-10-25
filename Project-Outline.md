@@ -55,3 +55,4 @@ An image associated with the workout <br/>
 
 # Profile Page
 * A page showing the User Profile
+![Profile Page](https://github.com/johnosbb/FullStackDeveloper/blob/master/FFLMockupProfilePage.jpg)
