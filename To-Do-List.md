@@ -1,5 +1,5 @@
 # To Do List
-
+[Return to Project Outline](https://github.com/Jadeosull93/FitForLife/wiki/Project-Outline)
 ## Research
 1. Find previously submitted projects and check level of functionality
 * https://poster-king.herokuapp.com/products/
