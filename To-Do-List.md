@@ -1,18 +1,8 @@
 # To Do List
 [Return to Project Outline](https://github.com/Jadeosull93/FitForLife/wiki/Project-Outline)
 ## Research
-1. Find previously submitted projects and check level of functionality
-* https://poster-king.herokuapp.com/products/
-* Repo: https://github.com/cfaulkner985/poster-king
+1. Find previously submitted projects and check level of functionality - [Completed](https://github.com/Jadeosull93/FitForLife/wiki/Done-List#research)
 
-* https://thatawkwardartist.herokuapp.com/
-* repo: https://github.com/Gareth1980/thatawkwardartist
-
-* https://codewouter-the-woodworks.herokuapp.com/
-* repo: https://github.com/codewouter/milestone4-the-woodworks
-
-* https://kyles-crittersv1.herokuapp.com/
-* Repo: https://github.com/Trevbytes/kyles_critters
 
 ## HTML Design
 1. Design the HTML for the Score Card. Use the mockup and initial design should just use a place holder for the workout details that will come from the database. Each workout should be a card with an small image/icon for that exercise, a description, brief instructions, a column indicating the points associated with that exercise and a empty box to enter the number of repetitions completed. The box should default to zero. 
