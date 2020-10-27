@@ -1,4 +1,5 @@
 # Fit For Life Project Outline
+[Main Wiki Page](https://github.com/Jadeosull93/FitForLife/wiki)
 
 [[To Do List]]<br/>
 [[ Done List]]
