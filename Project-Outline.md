@@ -44,7 +44,7 @@ An image associated with the workout <br/>
 ## Creating a score card
 * The user can create a score card from his profile page.
 * When a score card is created it is initially blank.
-* A score card is associated with a particular week. 
+* A score card is associated with a particular week,user and plan. 
 * Once created the user can complete the card and save the results.
 
 
