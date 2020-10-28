@@ -42,7 +42,8 @@ An image associated with the workout <br/>
 * An empty box that accepts a value between 0 and 1000. It defaults to 0 and only accepts numbers.
 * The card should change colour, enlarge or hover when the user enters it.
 ## Creating a score card
-* The user can create a score card from his profile page. When a score card is created it is initially blank.
+* The user can create a score card from his profile page.
+* When a score card is created it is initially blank.
 * A score card is associated with a particular week. 
 * Once created the user can complete the card and save the results.
 
