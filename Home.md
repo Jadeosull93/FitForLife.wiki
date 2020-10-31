@@ -7,6 +7,8 @@
 
 [[Django Template Reference]]
 
+[[Django Forms Reference]]
+
 [[Project Test Strategy]]
 
 [my django knowledgebase](https://github.com/Jadeosull93/PythonDjangoResearch/wiki)
