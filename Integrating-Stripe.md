@@ -3,7 +3,7 @@ Stripe works with what are called payment intents. The process will be that when
 We'll call the confirm card payment method from stripe js.
 Using the client secret which will verify the card number.
 ## Testing
-And enter the stripe test card number. You can use any CVC, any date in the future for the expiration date. And any five-digit postal code.<br/>
+And enter the stripe test card number. 424242424242, You can use any CVC, any date in the future for the expiration date. And any five-digit postal code.<br/>
 
 * [Test Site](https://dashboard.stripe.com/test/developers)
 * [Stripe Documentation](https://stripe.com/docs/payments/accept-a-payment?integration=elements)
