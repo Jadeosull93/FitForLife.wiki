@@ -11,6 +11,8 @@
 
 [[Project Test Strategy]]
 
+[[Integrating Stripe]]
+
 [my django knowledgebase](https://github.com/Jadeosull93/PythonDjangoResearch/wiki)
 
 # References to other Apps
