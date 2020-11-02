@@ -7,3 +7,10 @@ And enter the stripe test card number. 424242424242, You can use any CVC, any da
 
 * [Test Site](https://dashboard.stripe.com/test/developers)
 * [Stripe Documentation](https://stripe.com/docs/payments/accept-a-payment?integration=elements)
+
+## Creating a Web Hook Endpoint
+* Add a new endpoint with the URL of your site: https://8000-b..25............5.ws-eu01.gitpod.io/**checkout/wh**
+* Register to receive all events and add the endpoint.
+* This will take us to a page where we can reveal the web hook secret key. Add this to your: https://gitpod.io/settings/
+* You can send a test event from this page: https://dashboard.stripe.com/test/webhooks/
+* We can review logs here: https://dashboard.stripe.com/test/logs/
