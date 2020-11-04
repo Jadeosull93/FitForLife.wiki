@@ -22,6 +22,10 @@ c. Find 8 fitness, muscle building accessories we could sell. Add these as produ
 
 ## Django
 ### Add Stripe Capability
+Added but not functional
+
 ### Allow Cart details for members to be stored
+Needs to be evaluated
+
 ### Create Tests for all Apps
-1. Create a full test suite for the Product App and then use this as a template for all of the other Apps
+1. Create a full test suite for the Product App and then use this as a template for all of the other Apps - In progress
