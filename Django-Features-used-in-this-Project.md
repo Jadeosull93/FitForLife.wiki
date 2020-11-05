@@ -63,7 +63,7 @@
 # Setting up the Admin Environment
 ## Super User
 * python manage.py createsuperuser
-* admin/django_149
+* adminuser/django_149
 
 # Date and Time
 How to get a week number for a give date: datetime.date(2010, 6, 16).isocalendar()[1]. [See](https://docs.python.org/3/library/datetime.html#datetime.date.isocalendar)
