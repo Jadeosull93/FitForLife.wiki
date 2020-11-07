@@ -25,7 +25,7 @@
 
 ## Product and Plan Details
 1. Add a second plan to the database.
-2. The details for the plans need much more text, look at the detail page for the plan for example.
+2. The details for the plans need much more text, look at the detail page for the plan for example. https://8000-b21257e0-2b38-4ecc-9acc-ec7e9a9f2025.ws-eu01.gitpod.io/products/9/
 3. The plans page needs a pit more work, it appears off center with the image on the left and the text on the right.
 
 
@@ -36,6 +36,7 @@
 2. Allow Cart details for members to be stored - Needs to be evaluated
 3. Pagination
 4. Only members can see plans and get discounts
+5. Get email working
 
 ### Create Tests for all Apps
 1. Create a full test suite for the Product App and then use this as a template for all of the other Apps - In progress
