@@ -1,7 +1,16 @@
 # Done List
 [Return to Project Outline](https://github.com/Jadeosull93/FitForLife/wiki/Project-Outline)
+## Tasks Completed
+1. Complete the description for the three plans. A plan name, a summary description (5-6 lines), a detailed description using comma separated bullet points. It does not include the workouts, that only appears on the score card. -[Completed]
+2. Complete the text for each of the workouts in the database. Use the admin page to do this.  Each workout has a name, description, instructions and a small icon image. - _**[Completed] Note: Do we need to make the images smaller, they seem very big?**_
+3. We currently have 8 products, 4 bars and 4 drinks. Complete the descriptions for these and find the followings:<br/>
+a. Four more names for bars.<br/>
+b. For powder based products that we could sell, add these as products using admin. Don't worry about the images for now, just complete names, part numbers and descriptions. Follow the FFL naming convention.<br/>
+c. Find 8 fitness, muscle building accessories we could sell. Add these as products using admin interface. We do not sell large items so these should be items like wrist bands, small weights, stretch ropes or bands, a floor mat. We need to find images for these that do not have brand information on them or images whose brand information is easily covered. Send the pictures to me, ideally 1920 X 1080 resolution, but not essential.<br/>
 
-## Research
+4. Complete a design for the plan subscription that we can put in the product store. This should be like a membership card with the FFL branding (I have png files for our logo, use the bebas font if possible. We need one for each plan, use the image associated with the plan. - [Completed]
+
+## Research Completed
 1. Previously submitted projects and check level of functionality
 * https://poster-king.herokuapp.com/products/
 * Repo: https://github.com/cfaulkner985/poster-king
