@@ -11,9 +11,9 @@
 * Plans should go to the plans page or go to the detail page for or entry plan.
 * Equipment should go to the products page but with the equipment filter set.
 * The other one is called all products and should to the standard products page (for now).
-3. Remove the sort option on the plans page.
-4. How do we fix different lengths in cards, do we need to resize the images?
-5. Fix display of plans, two to a row.
+3. Remove the sort option on the plans page. - done
+4. How do we fix different lengths in cards, do we need to resize the images? - done
+5. Fix display of plans, two to a row. - done
 6. The find out more button does not go anywhere. I think maybe we need a page that summarises what we offer and the benefits of membership. On this page we should have an ability to buy one of the two plans, a link to the products page. etc
 7. It would be nice to add our logo under the Fit For Life title on the header.
 8. The profile page needs:
@@ -24,9 +24,9 @@
 
 
 ## Product and Plan Details
-1. Add a second plan to the database.
+1. Add a second plan to the database. - done
 2. The details for the plans need much more text, look at the detail page for the plan for example. https://8000-b21257e0-2b38-4ecc-9acc-ec7e9a9f2025.ws-eu01.gitpod.io/products/9/
-3. The plans page needs a pit more work, it appears off center with the image on the left and the text on the right.
+3. The plans page needs a pit more work, it appears off center with the image on the left and the text on the right. - done
 
 
 
