@@ -1,7 +1,9 @@
 [Main Page](https://github.com/Jadeosull93/FitForLife/wiki)
 # Django Forms Reference    
 ## Contact Form
-[Contact Form Example](https://learndjango.com/tutorials/django-email-contact-form)
+* [Contact Form Example](https://learndjango.com/tutorials/django-email-contact-form)
+* [Debugging Email Issues](https://stackoverflow.com/questions/31987569/django-not-sending-error-emails-how-can-i-debug)
+* Using gmail to send emails: [Here](export EMAIL_HOST_NAME="osullivanccuserjade@gmail.com")
 
 ## Hiding a form element
 * If we wish to hide a field, for example the plans field in the workout page then we hide it with.
