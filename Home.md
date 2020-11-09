@@ -13,8 +13,9 @@
 
 [[Integrating Stripe]]
 
-[my django knowledgebase](https://github.com/Jadeosull93/PythonDjangoResearch/wiki)
+[Django knowledgebase](https://github.com/Jadeosull93/PythonDjangoResearch/wiki)
 
+[[ Issues for Code Institute ]]
 # References to other Apps
 * [Simple Blog App](https://github.com/jhgaylor/django-blogger)
 
