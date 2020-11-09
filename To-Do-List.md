@@ -17,6 +17,7 @@
 * An indication of our membership, what we ordered, anything else?
 6. Maybe we still need some sort of community board, but not sure.
 7. Sign out page layout looks odd
+8. Register page also looks wrong too narrow
 
 
 
