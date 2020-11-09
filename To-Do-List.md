@@ -11,14 +11,12 @@
 * Plans should go to the plans page or go to the detail page for or entry plan.
 * Equipment should go to the products page but with the equipment filter set.
 * The other one is called all products and should to the standard products page (for now).
-3. Remove the sort option on the plans page. - done
-4. How do we fix different lengths in cards, do we need to resize the images? - done
-5. Fix display of plans, two to a row. - done
-6. The find out more button does not go anywhere. I think maybe we need a page that summarises what we offer and the benefits of membership. On this page we should have an ability to buy one of the two plans, a link to the products page. etc
-7. It would be nice to add our logo under the Fit For Life title on the header.
-8. The profile page needs:
+3. The find out more button does not go anywhere. I think maybe we need a page that summarises what we offer and the benefits of membership. On this page we should have an ability to buy one of the two plans, a link to the products page. etc
+4. It would be nice to add our logo under the Fit For Life title on the header.
+5. The profile page needs:
 * An indication of our membership, what we ordered, anything else?
-9. Maybe we still need some sort of community board, but not sure.
+6. Maybe we still need some sort of community board, but not sure.
+7. Sign out page layout looks odd
 
 
 
