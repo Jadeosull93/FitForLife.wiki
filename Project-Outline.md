@@ -2,7 +2,8 @@
 [Main Wiki Page](https://github.com/Jadeosull93/FitForLife/wiki)
 
 [[To Do List]]<br/>
-[[ Done List]]
+[[ Done List]]<br/>
+[[ Project Notes]]<br/>
 
 Fir For Life is a company that offer products for those interested in fitness, muscle build and healthy lifestyles. They have a number of premium branded products which can only be purchased through their website.
 
