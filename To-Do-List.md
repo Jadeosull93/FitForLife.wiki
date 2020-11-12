@@ -18,6 +18,16 @@
 6. Maybe we still need some sort of community board, but not sure.
 7. Sign out page layout looks odd
 8. Register page also looks wrong too narrow
+9. Product filter is now broken
+10. Pagination needs work
+11. Orders not going through
+12. Remove SKU
+13. Code for username and membership status
+14. Discount for members
+15. Remove who we are on landing page
+16. Make footer
+17. Make Navbar black with white text
+
 
 
 
