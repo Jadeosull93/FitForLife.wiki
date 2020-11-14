@@ -18,13 +18,13 @@
 6. Maybe we still need some sort of community board, but not sure.
 7. Sign out page layout looks odd
 8. Register page also looks wrong too narrow
-9. Product filter is now broken
+9. Product filter is now broken **- Fixed**
 10. Pagination needs work
-11. Orders not going through
-12. Remove SKU
+11. Orders page missing items column or else they cannot be seen, use djangouser to see an order
+12. Remove SKU - **Complete**
 13. Code for username and membership status
 14. Discount for members
-15. Remove who we are on landing page
+15. Add who we are on landing page
 16. Make footer
 17. Make Navbar black with white text
 
@@ -33,9 +33,9 @@
 
 
 ## Product and Plan Details
-1. Add a second plan to the database. - done
-2. The details for the plans need much more text, look at the detail page for the plan for example. https://8000-b21257e0-2b38-4ecc-9acc-ec7e9a9f2025.ws-eu01.gitpod.io/products/9/
-3. The plans page needs a pit more work, it appears off center with the image on the left and the text on the right. - done
+1. Add a second plan to the database. **- done**
+2. The details for the plans need much more text, look at the detail page for the plan for example. https://8000-b21257e0-2b38-4ecc-9acc-ec7e9a9f2025.ws-eu01.gitpod.io/products/9/ 
+3. The plans page needs a pit more work, it appears off center with the image on the left and the text on the right. **- done**
 
 
 
@@ -43,9 +43,9 @@
 ## Django
 1. Add Stripe Capability Added but not functional
 2. Allow Cart details for members to be stored - Needs to be evaluated
-3. Pagination
+3. Pagination - **Done**
 4. Only members can see plans and get discounts
-5. Get email working
+5. Get email working - Partially Done, **works on contact but not on registration**
 
 ### Create Tests for all Apps
-1. Create a full test suite for the Product App and then use this as a template for all of the other Apps - In progress
+1. Create a full test suite for the Product App and then use this as a template for all of the other Apps - **In progress**
