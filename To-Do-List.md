@@ -27,7 +27,10 @@
 15. Add who we are on landing page
 16. Make footer
 17. Make Navbar black with white text
-18: Remove link not working on cart Page
+18: Remove link not working on cart Page.
+19. The link, now checkout our latest deals needs to be changed to continue shipping and take the user back to the products page.
+20. Order History needs to be centered on the profile page.
+
 
 
 
