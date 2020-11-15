@@ -46,7 +46,8 @@
 3. Pagination - **Done**
 4. Only members can see plans and get discounts
 5. Get email working - Partially Done, **works on contact but not on registration**
-6. The profile page does not show the current details.
+6. The profile page does not show the current details. - **Done**
+7. Sort by doe snot work on product page
 
 ### Create Tests for all Apps
 1. Create a full test suite for the Product App and then use this as a template for all of the other Apps - **In progress**
