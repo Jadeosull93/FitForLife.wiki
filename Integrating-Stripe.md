@@ -14,3 +14,6 @@ And enter the stripe test card number. 424242424242, You can use any CVC, any da
 * This will take us to a page where we can reveal the web hook secret key. Add this to your: https://gitpod.io/settings/
 * You can send a test event from this page: https://dashboard.stripe.com/test/webhooks/
 * We can review logs here: https://dashboard.stripe.com/test/logs/
+
+## Testing a Web Hook Endpoint using CLI
+* [Stripe Documentation](https://stripe.com/docs/webhooks/test)
