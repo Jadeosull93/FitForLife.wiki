@@ -27,6 +27,7 @@
 15. Add who we are on landing page
 16. Make footer
 17. Make Navbar black with white text
+18: Remove link not working on cart Page
 
 
 
