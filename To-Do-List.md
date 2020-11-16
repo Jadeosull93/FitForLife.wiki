@@ -31,6 +31,7 @@
 19. The link, now checkout our latest deals needs to be changed to continue shipping and take the user back to the plans page. _**WIP**_
 20. Order History needs to be centered on the profile page.
 21. Add to Cart Buttons on the products page are confusing because you have to click on the text to get them to work
+22. Added test in the checkout page that might need formatting or centering. "Members can avail of a generous 20% discount on all orders,see our plans page"
 
 
 
