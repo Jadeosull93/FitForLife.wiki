@@ -22,14 +22,15 @@
 10. Pagination needs work
 11. Orders page missing items column or else they cannot be seen, use djangouser to see an order
 12. Remove SKU - **Complete**
-13. Code for username and membership status
+13. Code for username and membership status -  **Complete**
 14. Discount for members
-15. Add who we are on landing page
-16. Make footer
-17. Make Navbar black with white text
-18: Remove link not working on cart Page.
-19. The link, now checkout our latest deals needs to be changed to continue shipping and take the user back to the products page.
+15. Add who we are on landing page 
+16. Make footer _**WIP**_
+17. Make Navbar black with white text 
+18: Remove link not working on cart Page. 
+19. The link, now checkout our latest deals needs to be changed to continue shipping and take the user back to the plans page. _**WIP**_
 20. Order History needs to be centered on the profile page.
+21. Add to Cart Buttons on the products page are confusing because you have to click on the text to get them to work
 
 
 
