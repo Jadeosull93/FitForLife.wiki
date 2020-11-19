@@ -11,3 +11,10 @@
 `def __init__(self, *args, **kwargs):`
         `super().__init__(*args, **kwargs)`
         `self.fields['plans'].widget = forms.HiddenInput()`<br/>
+
+## Debugging a Post Request
+`    # Debug Code`
+    `for key in request.POST:`<br/>
+        `print(key)`<br/>
+        `value = request.POST[key]`<br/>
+        `print(value)`<br/>
