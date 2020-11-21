@@ -11,7 +11,7 @@
 * Plans should go to the plans page or go to the detail page for or entry plan.
 * Equipment should go to the products page but with the equipment filter set.
 * The other one is called all products and should to the standard products page (for now).
-3. The find out more button does not go anywhere. I think maybe we need a page that summarises what we offer and the benefits of membership. On this page we should have an ability to buy one of the two plans, a link to the products page. etc
+3. The find out more button does not go anywhere. I think maybe we need a page that summarises what we offer and the benefits of membership. On this page we should have an ability to buy one of the two plans, a link to the products page. etc - now points to about page
 4. It would be nice to add our logo under the Fit For Life title on the header.
 Ratings are showing on products add to cart page but we don not support ratings
 5. It also says 15% on any of our products for life, but our discount is actually 10% - done
