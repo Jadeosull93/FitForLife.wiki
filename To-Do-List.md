@@ -18,7 +18,7 @@ Ratings are showing on products add to cart page but we don not support ratings
 6. There is a checkbox on the checkout page under country, but no text to say what it is. - done
 7. Sign out page layout looks odd, not quite central
 8. We do not get a confirmation email after we sell something
-
+9.  Tried to add a logo but its not displaying correctly: <!-- <img class="logo-icon left" src="{{ MEDIA_URL }}heart250.jpg" alt="Logo">
 11. Orders page missing items column or else they cannot be seen, use djangouser to see an order
 13. Code for username and membership status -  member ship status not indicating Life Member ship
 14. Discount for members - need to confirm on all pages
