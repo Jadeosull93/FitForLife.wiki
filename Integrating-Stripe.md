@@ -17,3 +17,8 @@ And enter the stripe test card number. 424242424242, You can use any CVC, any da
 
 ## Testing a Web Hook Endpoint using CLI
 * [Stripe Documentation](https://stripe.com/docs/webhooks/test)
+
+## Webhook Problems
+2020-11-27T20:05:08.604987+00:00 app[web.1]: 2020-11-27 20:05:08,604 django       WARNING  Webhook:Invalid signature <br/>
+2020-11-27T20:05:08.605233+00:00 app[web.1]: 2020-11-27 20:05:08,605 django.request WARNING  Bad Request: /checkout/wh/ <br/>
+2020-11-27T20:05:08.605664+00:00 app[web.1]: 10.32.205.200 - - [27/Nov/2020:20:05:08 +0000] "POST /checkout/wh/ HTTP/1.1" 400 63 "-"  "Stripe/1.0 
