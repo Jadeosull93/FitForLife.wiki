@@ -22,3 +22,10 @@ And enter the stripe test card number. 424242424242, You can use any CVC, any da
 2020-11-27T20:05:08.604987+00:00 app[web.1]: 2020-11-27 20:05:08,604 django       WARNING  Webhook:Invalid signature <br/>
 2020-11-27T20:05:08.605233+00:00 app[web.1]: 2020-11-27 20:05:08,605 django.request WARNING  Bad Request: /checkout/wh/ <br/>
 2020-11-27T20:05:08.605664+00:00 app[web.1]: 10.32.205.200 - - [27/Nov/2020:20:05:08 +0000] "POST /checkout/wh/ HTTP/1.1" 400 63 "-"  "Stripe/1.0 
+
+2020-11-27T20:05:08.609348+00:00 heroku[router]: at=info method=POST path="/checkout/wh/" host=django-ffl-app.herokuapp.com request_id=479c689a-76da-4e7e-8e29-f3bb4c80a997 fwd="54.187.216.72" dyno=web.1 connect=1ms service=5ms status=400 bytes=318 protocol=https
+2020-11-27T20:05:08.604570+00:00 app[web.1]: 2020-11-27 20:05:08,604 django       WARNING  Webhook called
+2020-11-27T20:05:08.604780+00:00 app[web.1]: 2020-11-27 20:05:08,604 django       WARNING  Webhook: creating event
+2020-11-27T20:05:08.604987+00:00 app[web.1]: 2020-11-27 20:05:08,604 django       WARNING  Webhook:Invalid signature
+2020-11-27T20:05:08.605233+00:00 app[web.1]: 2020-11-27 20:05:08,605 django.request WARNING  Bad Request: /checkout/wh/
+2020-11-27T20:05:08.605664+00:00 app[web.1]: 10.32.205.200 - - [27/Nov/2020:20:05:08 +0000] "POST /checkout/wh/ HTTP/1.1" 400 63 "-" "Stripe/1.0 
