@@ -3,6 +3,7 @@
 ## Contact Form
 * [Contact Form Example](https://learndjango.com/tutorials/django-email-contact-form)
 * [Debugging Email Issues](https://stackoverflow.com/questions/31987569/django-not-sending-error-emails-how-can-i-debug)
+* Use https://accounts.google.com/b/0/DisplayUnlockCaptcha to unblock captcha
 * Using gmail to send emails: [Here](export EMAIL_HOST_NAME="osullivanccuserjade@gmail.com")
 
 ## Hiding a form element
