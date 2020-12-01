@@ -19,3 +19,4 @@
 # References to other Apps
 * [Simple Blog App](https://github.com/jhgaylor/django-blogger)
 
+[Guide to markdown language](https://docs.github.com/en/free-pro-team@latest/github/writing-on-github/creating-and-highlighting-code-blocks)
