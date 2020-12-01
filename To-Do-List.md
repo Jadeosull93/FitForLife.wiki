@@ -21,6 +21,7 @@ Before Evaluation
 18: Remove sort link not working on Products Page. 
 21. Add to Cart Buttons on the products page are confusing because you have to click on the text to get them to work
 7. Sort by does not work on product page
+8. On the product detail page qty text is not displaying corretcly
 
 ## Product and Plan Details
 
