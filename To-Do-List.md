@@ -26,7 +26,7 @@ a. That only the member gets a discount
 b. That any orders placed show up in profile
 c. that they receive confirmation emails
 14. On the product detail page qty text is not displaying corretcly
-
+15. We need to link in all the admin pages
 ## Product and Plan Details
 
 ## Django
