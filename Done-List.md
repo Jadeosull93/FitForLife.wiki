@@ -41,6 +41,8 @@
 3. Pagination - **Done**
 4. Only members can see plans and get discounts
 6. The profile page does not show the current details. - **Done**
+7. Add Stripe Capability Added but not functional - **Done**
+8. Get email working - Partially Done, **works on contact and registration, but not confirmation of order**
 
 
 ## Research Completed
