@@ -30,11 +30,11 @@ c. that they receive confirmation emails
 ## Product and Plan Details
 
 ## Django
-1. Add Stripe Capability Added but not functional
+1. 
 2. Allow Cart details for members to be stored - Needs to be evaluated
 3. Discount not showing on checkout page
 
-5. Get email working - Partially Done, **works on contact and registration, but not confirmation of order**
+
 
 ### Create Tests for all Apps
 1. Create a full test suite for the Product App and then use this as a template for all of the other Apps - **In progress**
