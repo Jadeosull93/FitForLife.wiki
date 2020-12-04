@@ -11,12 +11,12 @@ Before Final Evaluation
 ## HTML Design
 1. Need to add client side Javascript form validation to all forms: - numbers / letters only for certain fields
 2. Messages less than 10 characters should not be sent
-3. Arrow on button not in correct position
+3. Arrow on button not in correct position - can't find 
 4. Price should be recalculated on button press
 5. Change text of discount percentage - done
 6. Remove empty space at top of pages on mobile devices - done
-7. Change button format so you don't have to click in middle
-8. Centralise update info button, add padding to delivery info section
+7. Change button format so you don't have to click in middle - done 
+8. Centralise update info button, add padding to delivery info section - done 
 9. Pagination buttons - mobile - resize - done
 10 Change dollar to euro on checkout page - done
 11. Ratings are showing on products add to cart page but we don not support ratings - can't see this?
