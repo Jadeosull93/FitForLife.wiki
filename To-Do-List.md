@@ -13,19 +13,19 @@ Before Final Evaluation
 2. Messages less than 10 characters should not be sent
 3. Arrow on button not in correct position
 4. Price should be recalculated on button press
-5. Change text of discount percentage
-6. Remove empty space at top of pages on mobile devices
+5. Change text of discount percentage - done
+6. Remove empty space at top of pages on mobile devices - done
 7. Change button format so you don't have to click in middle
 8. Centralise update info button, add padding to delivery info section
-9. Pagination buttons - mobile - resize
-10 Change dollar to euro on checkout page
-11. Ratings are showing on products add to cart page but we don not support ratings
-12. It also says 15% on any of our products for life, but our discount is actually 20% 
+9. Pagination buttons - mobile - resize - done
+10 Change dollar to euro on checkout page - done
+11. Ratings are showing on products add to cart page but we don not support ratings - can't see this?
+12. It also says 15% on any of our products for life, but our discount is actually 20% - done
 13. Walk through the system with a new users: one who is a member, one who is not, confirm the following:
 a. That only the member gets a discount
 b. That any orders placed show up in profile
 c. that they receive confirmation emails
-14. On the product detail page qty text is not displaying corretcly
+14. On the product detail page qty text is not displaying corretcly - done
 15. We need to link in all the admin pages
 ## Product and Plan Details
 
