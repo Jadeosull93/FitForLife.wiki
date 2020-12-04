@@ -30,6 +30,15 @@
 10. 8. Register page also looks wrong too narrow - Fixed
 10. Pagination needs work - Fixed
 11. Remove SKU - **Complete**
+**After Review with Tutor**
+5. Change text of discount percentage - done
+6. Remove empty space at top of pages on mobile devices - done
+7. Change button format so you don't have to click in middle - done 
+8. Centralise update info button, add padding to delivery info section - done 
+9. Pagination buttons - mobile - resize - done
+10 Change dollar to euro on checkout page - done
+12. It also says 15% on any of our products for life, but our discount is actually 20% - done
+14. On the product detail page qty text is not displaying correctly - done
 
 ## Product and Plan Details
 1. Add a second plan to the database. **- done**
