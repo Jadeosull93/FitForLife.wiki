@@ -9,13 +9,12 @@ Before Final Evaluation
 
 
 ## HTML Design
-1. Need to add client side Javascript form validation to all forms: - numbers / letters only for certain fields
-2. Messages less than 10 characters should not be sent
+1. Need to add client side Javascript form validation to all forms: - numbers / letters only for certain fields - Added t contact form
+2. Messages less than 10 characters should not be sent- I added code for this but it would be good for the boxes or text to turn green when valid. Also, it there a way of hiding the message box error message, its a span.
 3. Arrow on button not in correct position - I think he means on the see workouts button, its too close to letters
 4. Price should be recalculated on button press
 5. I think the plans page needs text explaining that purchasing a membership gives access to all plans. We need to think about this because it is confusing, it looks like you are purchasing individual plans.
 11. Ratings are showing on products add to cart page but we don not support ratings - can't see this?
-12. Need help with the about contact form. We should only submit once validated.
 13. Walk through the system with a new users: one who is a member, one who is not, confirm the following:
 > a. That only the member gets a discount <BR>
 > b. That any orders placed show up in profile<BR>
