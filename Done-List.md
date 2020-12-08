@@ -39,6 +39,7 @@
 10 Change dollar to euro on checkout page - done
 12. It also says 15% on any of our products for life, but our discount is actually 20% - done
 14. On the product detail page qty text is not displaying correctly - done
+15. We need to link in all the admin pages - Done
 
 ## Product and Plan Details
 1. Add a second plan to the database. **- done**
