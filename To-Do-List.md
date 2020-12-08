@@ -17,6 +17,8 @@ Before Final Evaluation
 6. Remove rating from add product page
 7. Make sure add products validation works
 11. Ratings are showing on products add to cart page but we don not support ratings - can't see this?
+12 Update plan does not work, check other admin links
+13. Restyle admin page to look like rest of site
 12. Link text is showing as white and is invisible - done 
 13. Walk through the system with a new users: one who is a member, one who is not, confirm the following:
 > a. That only the member gets a discount <BR>
@@ -24,7 +26,7 @@ Before Final Evaluation
 > c. that they receive confirmation emails<BR>
 
 
-15. We need to link in all the admin pages
+
 ## Product and Plan Details
 
 ## Django
