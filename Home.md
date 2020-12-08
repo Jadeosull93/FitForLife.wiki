@@ -9,6 +9,8 @@
 
 [[Django Forms Reference]]
 
+[[Django Admin Page]]
+
 [[Project Test Strategy]]
 
 [[Integrating Stripe]]
