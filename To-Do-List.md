@@ -9,7 +9,7 @@ Before Final Evaluation
 
 
 ## HTML Design
-
+1. Remove unused code from plans page
 3. Arrow on button not in correct position - I think he means on the see workouts button, its too close to letters
 4. Price should be recalculated on button press. It is not possible to do this without significant change or by using something like Ajax. I feel at this point the update and delete methods supplied are sufficient. When the user changes the quantity he must update the order.
 
