@@ -40,6 +40,13 @@
 12. It also says 15% on any of our products for life, but our discount is actually 20% - done
 14. On the product detail page qty text is not displaying correctly - done
 15. We need to link in all the admin pages - Done
+12. Link text is showing as white and is invisible - done 
+11. Ratings are showing on products add to cart page but we don not support ratings - can't see this?
+7. Make sure add products validation works
+6. Remove rating from add product page
+1. Need to add client side Javascript form validation to all forms: - numbers / letters only for certain fields - Added t contact form
+2. Messages less than 10 characters should not be sent- I added code for this but it would be good for the boxes or text to turn green when valid. Also, it there a way of hiding the message box error message, its a span.
+5. I think the plans page needs text explaining that purchasing a membership gives access to all plans. We need to think about this because it is confusing, it looks like you are purchasing individual plans. - done
 
 ## Product and Plan Details
 1. Add a second plan to the database. **- done**
