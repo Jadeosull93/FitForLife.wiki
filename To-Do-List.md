@@ -9,14 +9,12 @@ Before Final Evaluation
 
 
 ## HTML Design
-1. Remove unused code from plans page
+
 3. Arrow on button not in correct position - I think he means on the see workouts button, its too close to letters
 4. Price should be recalculated on button press. It is not possible to do this without significant change or by using something like Ajax. I feel at this point the update and delete methods supplied are sufficient. When the user changes the quantity he must update the order.
 
 
 
-12 Update plan does not work, check other admin links
-13. Restyle admin page to look like rest of site
 
 13. Walk through the system with a new users: one who is a member, one who is not, confirm the following:
 > a. That only the member gets a discount <BR>
